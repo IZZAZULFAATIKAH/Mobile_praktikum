@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <excludeFolder url="file://$MODULE_DIR$/Modul 1/pengujian/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 1/pengujian/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 1/pengujian/build" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 10/gameapp/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 10/gameapp/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 10/gameapp/build" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 11/tasbih_11/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 11/tasbih_11/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 11/tasbih_11/build" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 2/row_and_column/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 2/row_and_column/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 2/row_and_column/build" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 3/alignment/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 3/alignment/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 3/alignment/build" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 4/demo_flexible/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 4/demo_flexible/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 4/demo_flexible/build" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 4/expanded/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 4/expanded/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 4/expanded/build" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 4/pemutar_musik/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 4/pemutar_musik/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 4/pemutar_musik/build" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 5/demo_card/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 5/demo_card/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 5/demo_card/build" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 5/demo_sizedbox/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 5/demo_sizedbox/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 5/demo_sizedbox/build" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 5/music_card/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 5/music_card/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 5/music_card/build" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 6/demo_gridvie/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 6/demo_gridvie/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 6/demo_gridvie/build" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 6/demo_gridview_builder/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 6/demo_gridview_builder/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 6/demo_gridview_builder/build" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 6/demo_listview/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 6/demo_listview/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 6/demo_listview/build" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 7/demo_navigasi/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 7/demo_navigasi/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 7/demo_navigasi/build" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 7/demo_navigasi_pageroute/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 7/demo_navigasi_pageroute/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 7/demo_navigasi_pageroute/build" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 7/tugas7/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 7/tugas7/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 7/tugas7/build" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 8/demo_navigasi_namedroute/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 8/demo_navigasi_namedroute/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 8/demo_navigasi_namedroute/build" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 8/tugas_modul8/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 8/tugas_modul8/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 8/tugas_modul8/build" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 9/counter_app/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 9/counter_app/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 9/counter_app/build" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 9/tugas_modul9/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 9/tugas_modul9/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Modul 9/tugas_modul9/build" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>
